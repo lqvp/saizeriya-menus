@@ -35,10 +35,10 @@
 | 2109 | エビとタラコのクリームグラタン（全粒粉） | Gratin with “TARAKO”Sauce & Shrimp | TARAKO醬蝦焗烤 | 391 | 400 | 481 | 2.1 | グランド | Grand Menu | 主 | ドリア&グラタン | false | 🥘 |  |
 | 2110 | タラコとポップコーンシュリンプのドリア |  |  | 382 | 420 | 624 | 2.7 | グランド | Grand Menu | 主 | ドリア&グラタン | false | 🥘 |  |
 | 2115 | ポップコーンシュリンプとタラコのクリームグラタン（全粒粉） |  |  | 391 | 430 | 591 | 2.6 | グランド | Grand Menu | 主 | ドリア&グラタン | false | 🥘 |  |
-| 2203 | バッファローモッツァレラのマルゲリータピザ | Pizza with  Buffalo Mozzarella Cheese | 水牛马苏里拉披萨 | 382 | 420 | 536 | 2.2 | グランド | Grand Menu | 主 | ピザ | false | 🍕 | PZ02 |
-| 2204 | 野菜ときのこのピザ | Pizza with Mushrooms & Vegetable Salsa | 蔬菜蘑菇比萨 | 382 | 420 | 568 | 2.6 | グランド | Grand Menu | 主 | ピザ | false | 🍕 | PZ04 |
-| 2206 | たっぷりコーンのピザ | Corn Pizza | 足量甜玉米比萨 | 382 | 420 | 564 | 2.6 | グランド | Grand Menu | 主 | ピザ | false | 🍕 | PZ06 |
-| 2208 | ソーセージピザ | Sausage Pizza | 香肠比萨 | 382 | 420 | 640 | 3.6 | グランド | Grand Menu | 主 | ピザ | false | 🍕 | PZ08 |
+| 2203 | バッファローモッツァレラのマルゲリータピザ | Pizza with  Buffalo Mozzarella Cheese | 水牛马苏里拉披萨 | 382 | 420 | 594 | 2.4 | グランド | Grand Menu | 主 | ピザ | false | 🍕 | PZ02 |
+| 2204 | 野菜ときのこのピザ | Pizza with Mushrooms & Vegetable Salsa | 蔬菜蘑菇比萨 | 382 | 420 | 626 | 2.9 | グランド | Grand Menu | 主 | ピザ | false | 🍕 | PZ04 |
+| 2206 | たっぷりコーンのピザ | Corn Pizza | 足量甜玉米比萨 | 382 | 420 | 579 | 2.7 | グランド | Grand Menu | 主 | ピザ | false | 🍕 | PZ06 |
+| 2208 | ソーセージピザ | Sausage Pizza | 香肠比萨 | 382 | 420 | 698 | 3.9 | グランド | Grand Menu | 主 | ピザ | false | 🍕 | PZ08 |
 | 2301 | タラコソースシシリー風 |  |  | 382 | 420 | 495 | 1.9 | グランド | Grand Menu | 主 | パスタ | false | 🍝 |  |
 | 2303 | ペペロンチーノ | Spaghetti Peperoncino | 香辣意面 | 291 | 320 | 542 | 2.3 | グランド | Grand Menu | 主 | パスタ | false | 🍝 | PA03 |
 | 2304 | パルマ風スパゲティ | Spaghetti with tomato＆pancetta | 番茄培根意大利面 | 364 | 400 | 753 | 3.1 | グランド | Grand Menu | 主 | パスタ | false | 🍝 | PA04 |
@@ -67,9 +67,9 @@
 | 3106 | プチフォッカ | Petit Focaccias | 迷你香草面包 | 137 | 150 | 214 | 0.8 | グランド | Grand Menu | 主 | ライス・パン | false | 🍞 | RP06 |
 | 3108 | ミニフィセル | Mini Ficelle | 迷你法式面包 | 137 | 150 | 189 | 1.0 | グランド | Grand Menu | 主 | ライス・パン | false | 🥖 | RP08 |
 | 3109 | ガーリックトースト | Garlic Toast | 蒜香烤面包 | 182 | 200 | 245 | 1.1 | グランド | Grand Menu | 主 | ライス・パン | false | 🥖 | RP09 |
-| 3110 | フォッカチオ |  |  | 145 | 160 | 241 | 0.6 | グランド | Grand Menu | 主 | ライス・パン | false | 🍞 |  |
-| 3111 | ガーリックフォッカチオ |  |  | 191 | 210 | 297 | 0.7 | グランド | Grand Menu | 主 | ライス・パン | false | 🍞 |  |
-| 3112 | シナモンフォッカチオ |  |  | 191 | 210 | 273 | 0.6 | グランド | Grand Menu | 主 | ライス・パン | false | 🍞 |  |
+| 3110 | フォッカチオ |  |  | 145 | 160 | 209 | 0.5 | グランド | Grand Menu | 主 | ライス・パン | false | 🍞 |  |
+| 3111 | ガーリックフォッカチオ |  |  | 191 | 210 | 265 | 0.6 | グランド | Grand Menu | 主 | ライス・パン | false | 🍞 |  |
+| 3112 | シナモンフォッカチオ |  |  | 191 | 210 | 241 | 0.5 | グランド | Grand Menu | 主 | ライス・パン | false | 🍞 |  |
 | 3201 | ティラミス　クラシコ | Tiramisu | 提拉米苏经典系列 | 291 | 320 | 233 | 0.1 | グランド | Grand Menu | 主 | デザート (すぐに) | false | 🧁 | DE01 |
 | 3204 | ジェラート＆シナモンプチフォッカ | Petit Focaccias with Cinamon Sugar & Italian Gelato | 肉桂糖迷你香草面包配意大利冰激淋 | 410 | 450 | 372 | 0.9 | グランド | Grand Menu | 主 | デザート (すぐに) | false | 🍨 | DE04 |
 | 3205 | ミルクジェラート | Italian Gelato | 意大利冰激淋 | 245 | 270 | 121 | 0.1 | グランド | Grand Menu | 主 | デザート (すぐに) | false | 🍨 | DE05 |

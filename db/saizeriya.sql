@@ -123,10 +123,10 @@ INSERT INTO menus VALUES(2108,'焼チーズ ミラノ風ドリア','Doria with M
 INSERT INTO menus VALUES(2109,'エビとタラコのクリームグラタン（全粒粉）','Gratin with “TARAKO”Sauce & Shrimp','TARAKO醬蝦焗烤',391,400,481,2.1,1,21,0,7,NULL);
 INSERT INTO menus VALUES(2110,'タラコとポップコーンシュリンプのドリア',NULL,NULL,382,420,624,2.7,1,21,0,7,NULL);
 INSERT INTO menus VALUES(2115,'ポップコーンシュリンプとタラコのクリームグラタン（全粒粉）',NULL,NULL,391,430,591,2.6,1,21,0,7,NULL);
-INSERT INTO menus VALUES(2203,'バッファローモッツァレラのマルゲリータピザ','Pizza with  Buffalo Mozzarella Cheese','水牛马苏里拉披萨',382,420,536,2.2,1,22,0,17,'PZ02');
-INSERT INTO menus VALUES(2204,'野菜ときのこのピザ','Pizza with Mushrooms & Vegetable Salsa','蔬菜蘑菇比萨',382,420,568,2.6,1,22,0,17,'PZ04');
-INSERT INTO menus VALUES(2206,'たっぷりコーンのピザ','Corn Pizza','足量甜玉米比萨',382,420,564,2.6,1,22,0,17,'PZ06');
-INSERT INTO menus VALUES(2208,'ソーセージピザ','Sausage Pizza','香肠比萨',382,420,640,3.6,1,22,0,17,'PZ08');
+INSERT INTO menus VALUES(2203,'バッファローモッツァレラのマルゲリータピザ','Pizza with  Buffalo Mozzarella Cheese','水牛马苏里拉披萨',382,420,594,2.4,1,22,0,17,'PZ02');
+INSERT INTO menus VALUES(2204,'野菜ときのこのピザ','Pizza with Mushrooms & Vegetable Salsa','蔬菜蘑菇比萨',382,420,626,2.9,1,22,0,17,'PZ04');
+INSERT INTO menus VALUES(2206,'たっぷりコーンのピザ','Corn Pizza','足量甜玉米比萨',382,420,579,2.7,1,22,0,17,'PZ06');
+INSERT INTO menus VALUES(2208,'ソーセージピザ','Sausage Pizza','香肠比萨',382,420,698,3.9,1,22,0,17,'PZ08');
 INSERT INTO menus VALUES(2301,'タラコソースシシリー風',NULL,NULL,382,420,495,1.9,1,23,0,18,NULL);
 INSERT INTO menus VALUES(2303,'ペペロンチーノ','Spaghetti Peperoncino','香辣意面',291,320,542,2.3,1,23,0,18,'PA03');
 INSERT INTO menus VALUES(2304,'パルマ風スパゲティ','Spaghetti with tomato＆pancetta','番茄培根意大利面',364,400,753,3.1,1,23,0,18,'PA04');
@@ -155,9 +155,9 @@ INSERT INTO menus VALUES(3104,'シナモンプチフォッカ','Petit Focaccia w
 INSERT INTO menus VALUES(3106,'プチフォッカ','Petit Focaccias','迷你香草面包',137,150,214,0.8,1,31,0,20,'RP06');
 INSERT INTO menus VALUES(3108,'ミニフィセル','Mini Ficelle','迷你法式面包',137,150,189,1,1,31,0,21,'RP08');
 INSERT INTO menus VALUES(3109,'ガーリックトースト','Garlic Toast','蒜香烤面包',182,200,245,1.1,1,31,0,21,'RP09');
-INSERT INTO menus VALUES(3110,'フォッカチオ',NULL,NULL,145,160,241,0.6,1,31,0,20,NULL);
-INSERT INTO menus VALUES(3111,'ガーリックフォッカチオ',NULL,NULL,191,210,297,0.7,1,31,0,20,NULL);
-INSERT INTO menus VALUES(3112,'シナモンフォッカチオ',NULL,NULL,191,210,273,0.6,1,31,0,20,NULL);
+INSERT INTO menus VALUES(3110,'フォッカチオ',NULL,NULL,145,160,209,0.5,1,31,0,20,NULL);
+INSERT INTO menus VALUES(3111,'ガーリックフォッカチオ',NULL,NULL,191,210,265,0.6,1,31,0,20,NULL);
+INSERT INTO menus VALUES(3112,'シナモンフォッカチオ',NULL,NULL,191,210,241,0.5,1,31,0,20,NULL);
 INSERT INTO menus VALUES(3201,'ティラミス　クラシコ','Tiramisu','提拉米苏经典系列',291,320,233,0.1,1,32,0,28,'DE01');
 INSERT INTO menus VALUES(3204,'ジェラート＆シナモンプチフォッカ','Petit Focaccias with Cinamon Sugar & Italian Gelato','肉桂糖迷你香草面包配意大利冰激淋',410,450,372,0.9,1,32,0,22,'DE04');
 INSERT INTO menus VALUES(3205,'ミルクジェラート','Italian Gelato','意大利冰激淋',245,270,121,0.1,1,32,0,22,'DE05');
